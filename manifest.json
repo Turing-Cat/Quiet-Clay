@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "__MSG_extensionName__",
   "description": "__MSG_extensionDescription__",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "default_locale": "en",
   "icons": {
     "16": "icons/icon-16.png",
@@ -13,21 +13,21 @@
   "theme": {
     "colors": {
       "frame": [240, 238, 230],
-      "frame_inactive": [227, 218, 204],
+      "frame_inactive": [232, 227, 217],
       "toolbar": [250, 249, 245],
       "tab_text": [20, 20, 19],
       "tab_background_text": [61, 61, 58],
       "bookmark_text": [20, 20, 19],
       "ntp_background": [250, 249, 245],
       "ntp_text": [20, 20, 19],
-      "ntp_link": [20, 20, 19],
+      "ntp_link": [143, 73, 53],
       "button_background": [245, 227, 199],
       "toolbar_button_icon": [61, 61, 58],
-      "omnibox_background": [240, 238, 230],
+      "omnibox_background": [245, 243, 237],
       "omnibox_text": [20, 20, 19],
       "omnibox_results_bg": [250, 249, 245],
       "omnibox_results_text": [20, 20, 19],
-      "omnibox_results_url": [20, 20, 19]
+      "omnibox_results_url": [143, 73, 53]
     }
   }
 }
